@@ -40,3 +40,25 @@ The Customer Order & Invoice Calculator includes the following features:
 
 * Python 3: The programming language used to develop the application.
 * GitHub: Used for project hosting, version control, and documentation.
+
+  Example Customer Order
+
+The application was tested using a customer order received by Northhub Business.
+
+Information	Value
+Customer Name	Sarah
+Product Name	Refrigerator
+Product Price	₦420,000
+Quantity	2
+Discount	₦40,000
+Amount Paid	₦600,000
+
+Example Invoice Calculations
+
+Calculation	Result
+Subtotal	₦840,000
+Final Invoice	₦800,000
+Discount Percentage	4.76%
+Outstanding Balance	₦200,000
+Fully Paid	False
+Owes Money	True
