@@ -20,3 +20,18 @@ The objectives of this project are to:
 * Use comparison operators to determine payment status.
 * Organise calculations into a complete Python program.
 * Display invoice information using clear and meaningful output labels.
+
+
+  Project Features
+
+The Customer Order & Invoice Calculator includes the following features:
+
+* Customer Information: Stores customer names and product information.
+* Subtotal Calculation: Calculates the total product cost using unit price and quantity.
+* Discount Calculation: Applies discounts to customer orders.
+* Discount Percentage: Calculates the discount as a percentage of the original subtotal.
+* Final Invoice Calculation: Determines the amount payable after applying discounts.
+* Outstanding Balance: Calculates the remaining amount a customer owes.
+* Payment Verification: Checks whether an invoice has been fully paid.
+* Payment Status: Determines whether a customer still owes money.
+* Invoice Presentation: Displays customer details, invoice calculations, and payment information using meaningful labels.
