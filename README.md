@@ -35,3 +35,8 @@ The Customer Order & Invoice Calculator includes the following features:
 * Payment Verification: Checks whether an invoice has been fully paid.
 * Payment Status: Determines whether a customer still owes money.
 * Invoice Presentation: Displays customer details, invoice calculations, and payment information using meaningful labels.
+
+  Technologies Used
+
+* Python 3: The programming language used to develop the application.
+* GitHub: Used for project hosting, version control, and documentation.
