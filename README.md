@@ -62,3 +62,17 @@ Discount Percentage	4.76%
 Outstanding Balance	₦200,000
 Fully Paid	False
 Owes Money	True
+
+Python Concepts Practised
+
+The following Python fundamentals were applied during the development of this project:
+
+* Variables: Storing customer, product, and invoice information.
+* Data Types: Working with strings, integers, floats, and booleans.
+* Arithmetic Operators: Performing multiplication, subtraction, and division for invoice calculations.
+* Comparison Operators: Using >= and < to determine payment status.
+* Boolean Values: Representing payment conditions using True and False.
+* Comments: Organising and explaining different sections of the program.
+* Print Statements: Displaying invoice information using meaningful labels.
+* Program Organisation: Combining variables, calculations, and output into one complete Python application.
+
